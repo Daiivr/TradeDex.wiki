@@ -1,0 +1,1 @@
+**El programa está diseñado para usarse en línea con un Nintendo Switch real, no con emuladores o redes LAN.**
