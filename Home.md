@@ -15,5 +15,3 @@ Los juegos compatibles actuales son:
 - Leyendas: ZA
 
 Si el juego no está en la lista, no es compatible. Es posible que esté buscando una modificacion de este programa que si es compatible con otros juegos o funciones que no figuran en esta wiki.
-
-El programa está diseñado para usarse en línea con un Nintendo Switch real, no con emuladores o redes LAN.
